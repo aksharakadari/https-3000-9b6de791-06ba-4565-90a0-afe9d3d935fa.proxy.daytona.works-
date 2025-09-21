@@ -1,0 +1,2 @@
+# https-3000-9b6de791-06ba-4565-90a0-afe9d3d935fa.proxy.daytona.works-
+Problem Statement (Short)  Many citizens struggle to access government services like Aadhaar and PAN due to complex forms, lack of voice support, and poor regional language accessibility. This leads to errors, delays, and exclusion—especially in rural and low-literacy areas.   Let me know if you want a matching one-line solution statement too!
